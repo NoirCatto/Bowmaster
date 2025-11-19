@@ -1,0 +1,27 @@
+{
+	"id": "bowmaster",
+	"name": "Bowmaster",
+	"description": "Ban <LINE> ana",
+
+	"features": 
+	{
+	"color": "2f2e34",
+		"custom_colors": 
+		[
+			{ "name": "Body", "story": "2f2e34", "arena": [ "2f2e34", "2f2e17", "2f1517", "212434" ] },
+			{ "name": "Eyes", "story": "6b8de5", "arena": [ "6b8de5", "6b8de5", "6b8de5", "6b8de5" ] }
+		],
+
+		"karma_cap": 5,
+		"can_maul": false,
+
+		"expedition_description": "Banbannna",
+		"world_state": ["Gourmand", "Red"],
+		
+		"select_menu_scene": "Slugcat_Bowmaster",
+		"select_menu_scene_ascended": "Slugcat_Bowmaster_Ghost",
+		"sleep_scene": "Slugcat_Bowmaster_Sleep"
+	}
+}
+
+

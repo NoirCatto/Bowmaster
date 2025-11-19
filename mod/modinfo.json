@@ -1,0 +1,11 @@
+{
+  "id": "NoirCatto.Bowmaster",
+  "name": "Bowmaster",
+  "version": "0.0.1",
+  "authors": "NoirCatto",
+  "description": "bananba",
+  "requirements": ["slime-cubed.slugbase"],
+  "requirements_names": ["SlugBase"],
+  "tags": ["Campaigns, Custom Slugcat"],
+  "checksum_override_version": true
+}
